@@ -633,8 +633,8 @@ GLOBAL_LIST_INIT(paper_blanks, init_paper_blanks_nova()) // NOVA EDIT CHANGE - O
 		return null
 	var/obj/item/photo/copied_ass = new /obj/item/photo(src)
 	var/datum/picture/toEmbed = new(name = "[ass]'s Ass", desc = "You see [ass]'s ass on the photo.", image = temp_img)
-	toEmbed.psize_x = 128
-	toEmbed.psize_y = 128
+	toEmbed.psize_x = 32
+	toEmbed.psize_y = 32
 	copied_ass.set_picture(toEmbed, TRUE, TRUE)
 	delete_paper(ASS_PAPER_USE)
 	use_toner(ASS_TONER_USE)
